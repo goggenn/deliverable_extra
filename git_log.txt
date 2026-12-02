@@ -1,0 +1,8 @@
+* 5c51808 - Georg R. Hagen, 12 hours ago : done every task, have to go over once more and add more comments on results
+* 8c80c36 - Georg R. Hagen, 13 hours ago : worked all the way to Low-Pass filtering and error reduction task
+* 0bf698b - Georg R. Hagen, 14 hours ago : frequency task
+* 44dfdd4 - Georg R. Hagen, 17 hours ago : part one; exact symoblic solution
+*   c56c88a - Georg R. Hagen, 17 hours ago : Merge remote main
+|\  
+| * d0f08aa - goggenn, 17 hours ago : Initial commit
+* cd1e34e - Georg R. Hagen, 17 hours ago : Gjort klart alt
